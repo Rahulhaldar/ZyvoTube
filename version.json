@@ -1,8 +1,16 @@
 {
   "versionCode": 9,
   "versionName": "1.0.4",
+  "latestVersionCode": 9,
+  "latestVersionName": "1.0.4",
   "releaseDate": "2026-11-29",
-  "apkUrl": "https://github.com/Rahulhaldar/ZyvoTube/releases/latest/download/app-release.apk",
+  "minimumSupportedVersionCode": 9,
+  "minVersionCode": 9,
+  "mandatory": true,
+  "title": "Critical Update: ZyvoTube v1.0.4",
+  "sha256": "68b1d0029f2b6b1757617472aa297d8680cfae667a4165fa543c46a7cd528601",
+  "apkUrl": "https://github.com/Rahulhaldar/ZyvoTube/releases/download/v1.0.4/app-release.apk",
+  "downloadUrl": "https://github.com/Rahulhaldar/ZyvoTube/releases/download/v1.0.4/app-release.apk",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.zyvotube.rahul",
-  "changelog": "ZyvoMusic Audio Studio (5-Band EQ, Synced Lyrics, Karaoke Vocal Remover, Ambient Sound Mixer), Channel Screen In-Channel Search with pure AMOLED mode, 0.25x Fine Scrubbing, and SponsorBlock integration."
+  "changelog": "• Background Playback: Seamless background audio and lock-screen controls for videos & music.\n• ZyvoMusic Audio Studio: 5-Band Equalizer, Bass Boost, and Synced Lyrics.\n• Channel Screen: In-channel search, video sorting (Latest, Popular, Oldest), and AMOLED mode.\n• Fixes: Resolved background audio pausing when exiting app or dismissing PiP."
 }
