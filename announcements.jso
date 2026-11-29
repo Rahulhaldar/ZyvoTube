@@ -1,17 +1,19 @@
 {
   "announcements": [
     {
-      "id": "announcement-welcome-2026",
-      "title": "Welcome to ZyvoTube v1.0.2!",
-      "message": "Welcome to ZyvoTube v1.0.2!",
+      "id": "announcement-v104-release",
+      "title": "Welcome to ZyvoTube & ZyvoMusic v1.0.4!",
+      "message": "Experience ZyvoMusic Audio Studio (5-Band EQ, Karaoke Mode, Synced Lyrics), Channel Screen In-Channel Search with AMOLED Mode, and 0.25x Fine Scrubbing.",
       "type": "INFO",
-      "publishDate": "2026-11-09T00:00:00Z",
+      "version": "1.0.4",
+      "isNew": true,
+      "publishDate": "2026-11-29T00:00:00Z",
       "expiryDate": "2027-12-31T23:59:59Z",
-      "minVersionCode": 3,
+      "minVersionCode": 1,
       "maxVersionCode": 99999,
       "deepLink": "zyvotube://releases",
-      "actionText": "Get ZyvoTube",
-      "actionUrl": "https://play.google.com/store/apps/details?id=com.zyvotube.rahul",
+      "actionText": "Explore What's New",
+      "actionUrl": "https://github.com/Rahulhaldar/ZyvoTube/releases",
       "isDismissible": true,
       "priority": 10
     }

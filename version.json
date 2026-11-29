@@ -1,1 +1,8 @@
-x
+{
+  "versionCode": 9,
+  "versionName": "1.0.4",
+  "releaseDate": "2026-11-29",
+  "apkUrl": "https://github.com/Rahulhaldar/ZyvoTube/releases/latest/download/app-release.apk",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.zyvotube.rahul",
+  "changelog": "ZyvoMusic Audio Studio (5-Band EQ, Synced Lyrics, Karaoke Vocal Remover, Ambient Sound Mixer), Channel Screen In-Channel Search with pure AMOLED mode, 0.25x Fine Scrubbing, and SponsorBlock integration."
+}

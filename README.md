@@ -4,31 +4,34 @@
 
 # 🎬 ZyvoTube
 
-### Watch. Explore. Zyvo.
+### Watch. Listen. Explore. Zyvo.
 
-**A lightweight, modern Android video experience built for watching, discovering, Shorts, smooth playback, and downloads.**
+**The ultimate all-in-one Android application for YouTube & YouTube Music — ad-free streaming, SponsorBlock, background audio, synchronized lyrics, channel exploration, and high-speed downloads.**
 
 <p>
   <a href="https://github.com/Rahulhaldar/ZyvoTube/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Rahulhaldar/ZyvoTube?display_name=tag&style=for-the-badge&color=ed0716&label=LATEST%20RELEASE" alt="Latest Release">
+    <img src="https://img.shields.io/github/v/release/Rahulhaldar/ZyvoTube?display_name=tag&style=for-the-badge&color=ed0716&label=LATEST%20APK%20RELEASE" alt="Latest APK Release">
   </a>
-  <img src="https://img.shields.io/badge/Android-API%2024%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Kotlin-Android-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-UI-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/Media3-Playback-6C63FF?style=for-the-badge" alt="Media3">
+  <a href="https://play.google.com/store/apps/details?id=com.zyvotube.rahul">
+    <img src="https://img.shields.io/badge/Google%20Play-Available-01875f?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play">
+  </a>
+  <img src="https://img.shields.io/badge/Android-API%2026%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/AMOLED-Pitch%20Black-000000?style=for-the-badge" alt="AMOLED Black">
 </p>
 
 <p>
-  <a href="https://zyvotube.in">🌐 Website</a>
+  <a href="https://zyvotube.in">🌐 Official Website</a>
   ·
-  <a href="https://github.com/Rahulhaldar/ZyvoTube/releases">📦 Releases</a>
+  <a href="https://github.com/Rahulhaldar/ZyvoTube/releases/latest">⬇️ Download APK</a>
+  ·
+  <a href="https://play.google.com/store/apps/details?id=com.zyvotube.rahul">🛒 Google Play</a>
   ·
   <a href="https://github.com/Rahulhaldar/ZyvoTube/issues">🐛 Report an Issue</a>
 </p>
 
 <br>
 
-**Built with ❤️ by Rahul Haldar**
+**Developed with ❤️ by Rahul Haldar**
 
 </div>
 
@@ -36,562 +39,133 @@
 
 ## 🧭 What is ZyvoTube?
 
-**ZyvoTube** is an independently developed Android video application focused on keeping the everyday video experience simple, fast and lightweight.
+**ZyvoTube** is an ultra-fast, modern, all-in-one Android video and music streaming application. Designed for a clean, distraction-free viewing and listening experience, ZyvoTube combines **clutter-free video streaming**, **TikTok-style Shorts**, and **a full-featured standalone music player (ZyvoMusic)** into one lightweight app.
 
-The project is designed around a few core ideas:
-
-- 🎬 **Watch** without unnecessary clutter
-- 🔎 **Explore** content quickly
-- 📱 **Scroll** through Shorts
-- ⬇️ **Download** supported video and audio
-- 🎵 **Keep M4A audio** in a player-friendly format
-- 🔊 **Continue playback** in the background
-- 🖼️ **Use Picture-in-Picture** when multitasking
-- 🧹 **Keep storage clean** with the built-in cache cleaner
-
-> **ZyvoTube is built as a personal independent project by Rahul Haldar.**
+No intrusive mid-roll video ads, no subscription walls for background listening, and full freedom to save and download media offline.
 
 ---
 
-# 🚀 ZyvoTube v1.0.2
+# 🚀 What's New in v1.0.4+
 
 <div align="center">
 
-### Latest Google Play release
-
-| Release Detail | Value |
+| App Detail | Information |
 |---|---|
-| 📱 Version | **1.0.2** |
-| 🔢 Version Code | **Managed by Google Play** |
-| 📦 Package | `com.zyvotube.rahul` |
-| 💾 Distribution | **Google Play** |
-| 🏷️ Release | **v1.0.2** |
-| 📅 Status | **Available on Google Play** |
-
-<br>
-
-<a href="https://play.google.com/store/apps/details?id=com.zyvotube.rahul"><img src="https://img.shields.io/badge/GET%20IT%20ON-Google%20Play-01875f?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+| 📱 **App Version** | **1.0.4+ (Latest Stable)** |
+| 📦 **Package Name** | `com.zyvotube.rahul` |
+| 🤖 **Android Support** | **Android 8.0+ (API 26 to Android 15/16)** |
+| 🎨 **Theme** | **Material 3 Dynamic Theming + AMOLED Pitch Black** |
+| 🎧 **Music Engine** | **ZyvoMusic DSP Studio (EQ, Reverb, Karaoke Mode)** |
+| 💾 **Distribution** | **Direct APK (GitHub) & Google Play Store** |
 
 </div>
 
-### What's new
+### 🔥 Major Highlights in This Update:
 
-**Welcome to ZyvoTube v1.0.2!**
+1. **🎨 Complete Channel Screen Overhaul:**
+   - **In-Channel Real-Time Search:** Search and filter any creator's Videos, Shorts, and Playlists in real-time right inside the top bar with instant search field, clear button, and empty search states.
+   - **Full Adaptive & AMOLED Black Theme:** Seamless Light, Dark, and Pitch Black AMOLED modes across all creator profiles.
+   - **Dynamic Cinematic Banner:** 16:5.2 aspect ratio with bottom gradient scrim, plus an ambient gradient fallback for channels without custom banners.
+   - **Creator Identity & Verified Checkmark:** Clean subscriber count, video count, verified creator checkmark badge, and expandable bio card.
+   - **Quick Action Chips Row:** Direct 1-tap `[ 🔍 Search ]`, `[ 🔀 Shuffle all ]`, `[ 🔗 Share ]`, and `[ ℹ️ About ]` buttons below Subscribe.
+   - **Refined Tab Indicator:** Rounded top capsule indicator in signature ZyvoTube Red.
 
-Install or update ZyvoTube through [Google Play](https://play.google.com/store/apps/details?id=com.zyvotube.rahul).
+2. **🎵 Dedicated ZyvoMusic Experience:**
+   - **Pure Audio Focus:** Stream music with dynamic album art and live audio wave visualizer.
+   - **Synchronized Karaoke Lyrics:** Real-time scrolling lyrics synchronized to the millisecond with `±0.5s` offset nudge timing fine-tuning.
+   - **DSP Audio Studio:** 5-band graphic equalizer, bass boost, 3D virtualizer, real-time pitch/tempo shifter, and reverb presets (Small Room, Large Hall, Studio).
+   - **1-Tap Karaoke / Vocal Remover Mode:** Live center-channel vocal attenuation for instant sing-along fun.
+   - **Ambient Focus Sound Mixer:** Overlay relaxing sounds (Rain, Vinyl Crackle, Cafe, Brown Noise) underneath any song or podcast with independent volume control.
+   - **True Gapless Playback:** Pre-buffering track transitions for live concerts and DJ mixes.
+   - **Smart Offline Mixtape:** Automatic Wi-Fi caching of your top favorites and daily mixes for offline flights or zero-network commutes.
 
----
+3. **🎬 Advanced Watch & Player Superpowers:**
+   - **Color-Coded SponsorBlock Seekbar:** Segment highlighting and automatic skipping for sponsors, intros, outros, and self-promotions.
+   - **Slide Up for Fine Scrubbing:** Ultra-precise 0.25x micro-frame seeking with subtle haptic feedback.
+   - **Skip Silence ("Smart Speed"):** Automatic silence trimming for podcasts and lectures without voice distortion.
+   - **Timestamped Comments & Search:** Search inside comments and filter chapters/highlights (`All | Timestamps (02:14) | Questions`) to jump straight to discussed moments.
+   - **Seamless Watch ↔ ZyvoMusic Synced Handoff:** 1-tap transition from video to ZyvoMusic while preserving exact timestamp, EQ, and lyrics.
+   - **Feed Keyword & Spoiler Shield:** Global blocked-words filter across Home, Trending, and Search feeds.
 
-# ✨ What You Can Do
-
-## 🎬 Watch
-
-ZyvoTube puts the player first.
-
-- Smooth video playback
-- Dedicated fullscreen experience
-- Playback controls
-- Seeking and duration controls
-- Captions support where available
-- Playback speed controls where supported
-- Related content
-- Watch history
-- Continue watching
-- Background playback
-- Picture-in-Picture
-
----
-
-## 📱 Shorts
-
-A dedicated vertical video experience for quick discovery.
-
-- Vertical swipe-based feed
-- Automatic progression to the next Short
-- Short-form playback
-- Download support where available
-- Background playback support
-- Fast content switching
-- Session-level duplicate protection
-- Preloading for nearby content
-
-> ZyvoTube's Shorts experience is designed to feel quick without turning the whole app into a heavy client.
+4. **🔎 Universal Search & Discovery:**
+   - **Multi-Type Instant Filters:** Switch between **All**, **Videos**, **Channels**, **Shorts**, and **Playlists** with YouTube-style filter chips.
+   - **Instant Search Suggestions:** Interactive recent search history chips with 1-tap deletion.
 
 ---
 
-## 🔎 Search & Discovery
+# ✨ Core Features
 
-Find content without digging through complicated menus.
-
-- Video search
-- Shorts discovery
-- Channel discovery
-- Search result filtering
-- Related content
-- Thumbnail loading
-- Metadata caching
-- Independent feed state
-- Pagination support
+## 🎬 Video Player
+- **Zero Intrusive Ads:** Stream your favorite content without disruptive video ads.
+- **SponsorBlock Integration:** Auto-skip sponsored segments, channel intros, and promos.
+- **High-Definition Streaming:** 720p, 1080p, 1440p, and 4K 60fps support.
+- **0.25x Fine Scrubbing:** Slide finger upward while scrubbing for frame-by-frame precision.
+- **Smart Speed (Skip Silence):** Skip silent pauses in lectures and podcasts.
+- **Picture-in-Picture (PiP):** Floating mini-player while chatting or using other apps.
+- **Background Audio:** Continue listening with screen off or while browsing other apps.
 
 ---
 
-# ⬇️ Download System
-
-ZyvoTube includes a focused download experience for supported media.
-
-### 🎥 Video Downloads
-
-- Supported video downloads
-- Download progress
-- Success and failure states
-- Download notifications
-- File validation
-- Local device storage integration
-
-### 🎵 M4A Audio Downloads
-
-Audio is intentionally kept lightweight.
-
-- Direct **M4A** audio downloads
-- No FFmpeg dependency required for the current M4A pipeline
-- Player-friendly audio files
-- Music-player visibility on supported Android devices
-- Background playback support
-
-> **M4A is the current preferred audio format in ZyvoTube.**
+## 🎵 ZyvoMusic (The Ultimate Audio Suite)
+- **Standalone Audio Player:** Pure music interface without video clutter.
+- **Synchronized Live Lyrics:** Synced scrolling karaoke lyrics with timing offset adjustments.
+- **5-Band Equalizer & DSP Effects:** Custom EQ presets, Bass Boost, Reverb, and Tempo/Pitch tuning.
+- **1-Tap Vocal Remover / Karaoke:** Sing along to any track with real-time vocal suppression.
+- **Ambient Focus Sound Mixer:** Layer Rain, Cafe, Vinyl Crackle, or Brown Noise behind music.
+- **Smart Offline Mixtape:** Automatically keeps your favorite tracks cached offline.
+- **True Gapless Playback:** Seamless transitions between album tracks.
+- **Sleep Timer:** Set a timer to automatically stop playback when you fall asleep.
 
 ---
 
-# 🔊 Background Playback
-
-Continue listening while using other parts of your phone.
-
-- Media playback continues outside the main screen
-- System media controls
-- Notification playback controls
-- Resume playback position
-- Audio-focused playback
+## 📱 Shorts Feed
+- **Vertical Swipe Feed:** Fast, continuous TikTok-style swipe transitions.
+- **Smart Preloading:** Pre-buffers upcoming Shorts for instant playback.
+- **Duplicate Protection:** Built-in session de-duplication so you never see repeat Shorts.
+- **1-Tap Short Downloads:** Save Shorts directly to your device storage.
 
 ---
 
-# 🖼️ Picture-in-Picture
-
-Watch while doing something else.
-
-ZyvoTube supports Android Picture-in-Picture for compatible playback flows, allowing the video to continue in a floating player while another app is being used.
-
----
-
-# 🧹 Cache Cleaner
-
-ZyvoTube includes a dedicated cache-cleaning system.
-
-### What it manages
-
-- App cache
-- External app cache
-- Cache size detection
-- Manual cleaning
-- Automatic cleanup checks
-
-### Safety design
-
-The cleaner is intended to target cache locations only.
-
-Completed user downloads and important app files are not treated as disposable cache.
+## ⬇️ High-Speed Download Engine
+- **Direct Video Downloads:** Multi-quality video downloads saved directly to your phone.
+- **Crystal-Clear M4A Audio Downloads:** Download player-ready M4A audio with embedded titles, artists, and album artwork.
+- **Background Download Queue:** Reliable background downloading with Android notification progress bars.
+- **Storage Cache Manager:** 1-tap cache cleaner to keep internal phone storage clean.
 
 ---
 
-# 🎨 ZyvoTube Design
-
-The visual direction is intentionally different from a basic Android media app.
-
-### Brand
-
-**ZyvoTube**
-
-### Visual identity
-
-- Crimson / red accent
-- Clean dark UI
-- Strong typography
-- Rounded surfaces
-- Modern cards
-- Lightweight animations
-- Minimal visual noise
-- Video-first layouts
-
-### Navigation
-
-The app is organized around the main areas users actually need:
-
-**Home · Shorts · Subscriptions · Notifications · You**
+## 🎨 Design & Personalization
+- **Material 3 Expressive Design:** Modern Android theming matching your device wallpaper.
+- **Pure AMOLED Black Mode:** Deep pitch-black theme designed for OLED battery saving.
+- **Keyword & Spoiler Shield:** Block clickbait phrases, spoilers, or unwanted topics across feeds.
+- **Custom Home Layout:** Toggle Continue Watching, Trending feeds, and study focus mode.
 
 ---
 
-# 📸 Screenshots
+# 📥 How to Install ZyvoTube APK
 
-<div align="center">
+Installing ZyvoTube on your Android phone takes less than a minute:
 
-### 🏠 Home
+1. **Download the APK:**
+   - Tap [Download Latest APK](https://github.com/Rahulhaldar/ZyvoTube/releases/latest) or visit [zyvotube.in/download](https://zyvotube.in/download).
+2. **Open the downloaded file:**
+   - Tap the downloaded `.apk` file from your browser downloads or file manager.
+3. **Allow Installation:**
+   - If prompted, tap **Settings** and enable **"Allow from this source"**.
+4. **Tap Install:**
+   - Complete installation and open ZyvoTube!
 
-<img src="https://zyvotube.in/assets/Home.jpg" alt="ZyvoTube Home" width="220">
-
-<br><br>
-
-### ▶️ Player
-
-<img src="https://zyvotube.in/assets/Play.jpg" alt="ZyvoTube Player" width="220">
-
-<br><br>
-
-### 📱 Shorts
-
-<img src="https://zyvotube.in/assets/Shorts.jpg" alt="ZyvoTube Shorts" width="220">
-
-</div>
-
-> If the screenshot URLs are moved in the website repository later, update these image paths in this README.
+*(Alternatively, you can install and update directly from the [Google Play Store](https://play.google.com/store/apps/details?id=com.zyvotube.rahul)).*
 
 ---
 
-# 🧩 Technology Stack
+# 📦 Download Links
 
-| Area | Technology |
-|---|---|
-| Language | Kotlin |
-| UI | Jetpack Compose |
-| Android UI | AndroidX |
-| Playback | AndroidX Media3 |
-| Networking | OkHttp / project networking layer |
-| Async | Kotlin Coroutines |
-| State | StateFlow |
-| Local storage | Android storage APIs |
-| Analytics | Firebase Analytics |
-| Crash reporting | Firebase Crashlytics |
-| Build | Gradle |
-| Optimization | R8 + Resource Shrinking |
-| Release | Signed Android APK |
-
----
-
-# 🏗️ High-Level Architecture
-
-```text
-┌──────────────────────────────────────────────┐
-│                 ZyvoTube UI                  │
-│          Jetpack Compose / AndroidX          │
-└──────────────────────┬───────────────────────┘
-                       │
-                       ▼
-┌──────────────────────────────────────────────┐
-│             Screen State / ViewModel         │
-│               StateFlow / Coroutines         │
-└──────────────────────┬───────────────────────┘
-                       │
-                       ▼
-┌──────────────────────────────────────────────┐
-│             Application Services             │
-│ Search · Feed · Playback · Downloads         │
-└───────────────┬──────────────┬───────────────┘
-                │              │
-                ▼              ▼
-       ┌────────────────┐  ┌─────────────────┐
-       │ Media3 Player  │  │ Download Layer  │
-       │ Video / Audio  │  │ Video / M4A     │
-       └───────┬────────┘  └────────┬────────┘
-               │                    │
-               ▼                    ▼
-       ┌─────────────────────────────────────┐
-       │           Android Device            │
-       │ Storage · MediaSession · PiP · OS   │
-       └─────────────────────────────────────┘
-```
-
----
-
-# ⚡ Performance & APK Size
-
-One of the project goals is keeping ZyvoTube lightweight.
-
-The current ZyvoTube release is distributed through Google Play.
-
-- R8 code shrinking
-- Resource shrinking
-- Release-only optimization
-- No FFmpeg dependency in the current M4A pipeline
-- Focused native dependency footprint
-- Lightweight release packaging
-
-### Current release size
-
-**Google Play distribution**
-
-This is intentional.
-
-> The target for the public ZyvoTube release was approximately **8–9 MB**, rather than shipping an unnecessarily large APK.
-
----
-
-# 🔐 Package & Release Identity
-
-The public ZyvoTube application identity is:
-
-```text
-Application ID:
-com.zyvotube.rahul
-
-Version:
-1.0.2
-
-Version Code:
-Managed by Google Play
-```
-
-### Important for future updates
-
-Future ZyvoTube updates must keep:
-
-```text
-com.zyvotube.rahul
-```
-
-and must continue using the same release signing identity.
-
-Changing the application ID would create a different Android application rather than a normal update.
-
----
-
-# 🛡️ Safety & Distribution
-
-ZyvoTube is distributed through the project's official website and GitHub Releases.
-
-### Official sources
-
-🌐 **Website**
-
-https://zyvotube.in
-
-📦 **GitHub Repository**
-
-https://github.com/Rahulhaldar/ZyvoTube
-
-🚀 **Latest Release**
-
-https://github.com/Rahulhaldar/ZyvoTube/releases/latest
-
-📲 **Google Play**
-
-https://play.google.com/store/apps/details?id=com.zyvotube.rahul
-
-### Android installation
-
-Android may scan APKs installed outside Google Play with Play Protect.
-
-**Keep Play Protect enabled.**
-
-If Android displays a warning, verify the APK source and SHA-256 before continuing.
-
----
-
-# 📊 Telemetry & Stability
-
-ZyvoTube includes Firebase-based telemetry for project monitoring and stability.
-
-### App events
-
-The project tracks relevant events such as:
-
-- App opens
-- Video playback
-- Shorts viewing
-- Download started
-- Download completed
-- Download failed
-- Background playback
-
-### Crash reporting
-
-Firebase Crashlytics is used for crash and non-fatal issue reporting.
-
-The goal is to use these signals to identify real-world problems and improve future releases.
-
----
-
-# 🧪 Release Testing Checklist
-
-Before considering a build ready for public distribution:
-
-### Installation
-
-- [ ] Fresh APK installation
-- [ ] Play Protect scan
-- [ ] App launches correctly
-- [ ] Correct package identity
-- [ ] Correct version and version code
-
-### Playback
-
-- [ ] Normal video playback
-- [ ] Seek
-- [ ] Fullscreen
-- [ ] Captions where available
-- [ ] Playback speed
-- [ ] Background playback
-- [ ] Picture-in-Picture
-
-### Shorts
-
-- [ ] Shorts feed loads
-- [ ] Swipe to next Short
-- [ ] No excessive duplicate items
-- [ ] Auto progression
-- [ ] Download flow
-
-### Downloads
-
-- [ ] Video download
-- [ ] M4A download
-- [ ] Download progress
-- [ ] Download completion
-- [ ] Failed download handling
-- [ ] Music Player visibility for M4A
-- [ ] Download notification
-
-### Storage
-
-- [ ] Cache size detection
-- [ ] Clean Now
-- [ ] Automatic cache cleanup
-- [ ] User downloads remain safe
-
-### Firebase
-
-- [ ] Analytics events
-- [ ] Crashlytics initialization
-- [ ] Non-fatal reporting
-
----
-
-# 🗂️ Project Structure
-
-A simplified view of the application architecture:
-
-```text
-ZyvoTube/
-│
-├── app/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/
-│   │       ├── res/
-│   │       └── AndroidManifest.xml
-│   │
-│   ├── build.gradle.kts
-│   └── google-services.json
-│
-├── gradle/
-│
-├── build.gradle.kts
-├── settings.gradle.kts
-└── README.md
-```
-
-> The exact source tree can evolve as the project grows.
-
----
-
-# 🛠️ Development
-
-### Requirements
-
-Recommended development environment:
-
-- Android Studio
-- JDK 17
-- Android SDK
-- Git
-- Gradle / Gradle Wrapper
-
-### Build
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Rahulhaldar/ZyvoTube.git
-cd ZyvoTube
-```
-
-Then open the project in Android Studio and allow Gradle to sync.
-
-Build a release using the project's configured Gradle setup.
-
-> Release signing credentials and private keys should never be committed to GitHub.
-
----
-
-# 📦 Releases
-
-| Version | Status | APK |
+| Channel | Format | Link |
 |---|---|---|
-| **v1.0.2** | 🟢 Available on Google Play | — |
-
-See all releases:
-
-https://github.com/Rahulhaldar/ZyvoTube/releases
-
----
-
-# 🗺️ Project Direction
-
-Future development may focus on:
-
-- ⚡ Faster startup
-- 🎬 Faster video resolution
-- 📱 Smoother Shorts transitions
-- ⬇️ Better download reliability
-- 🎵 Improved audio metadata
-- 🧹 Further storage improvements
-- 📊 Better stability monitoring
-- 🎨 Continued UI polish
-- 🔧 Bug fixes based on real-device testing
-
-The project will prioritize stability before adding unnecessary features.
-
----
-
-# 🤝 Feedback & Bug Reports
-
-Found something broken?
-
-Please create a GitHub issue with:
-
-1. Device model
-2. Android version
-3. ZyvoTube version
-4. What you expected
-5. What actually happened
-6. Steps to reproduce
-7. Screenshot or screen recording when useful
-
-🐛 **Report an issue:**
-
-https://github.com/Rahulhaldar/ZyvoTube/issues
-
----
-
-# ⭐ Support ZyvoTube
-
-If you find the project useful:
-
-- ⭐ Star the repository
-- 🐛 Report reproducible bugs
-- 💡 Share useful ideas
-- 🧪 Help test releases
-- 📢 Share the official website
-- 🔧 Contribute where appropriate
-
-Every useful report helps make the next release better.
+| **GitHub Releases** | APK (Direct) | [Download Latest APK (v1.0.4)](https://github.com/Rahulhaldar/ZyvoTube/releases/latest) |
+| **Google Play Store** | Play App | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.zyvotube.rahul) |
+| **Official Website** | Direct / Play | [zyvotube.in](https://zyvotube.in) |
 
 ---
 
@@ -599,33 +173,32 @@ Every useful report helps make the next release better.
 
 <div align="center">
 
-<img src="https://github.com/Rahulhaldar.png" width="96" height="96" alt="Rahul Haldar">
+<img src="https://github.com/Rahulhaldar.png" width="100" height="100" style="border-radius:50%;" alt="Rahul Haldar">
 
-## Rahul Haldar
-
-**Creator & Developer of ZyvoTube**
+### **Rahul Haldar**
+**Creator & Lead Developer of ZyvoTube & ZyvoMusic**
 
 <a href="https://github.com/Rahulhaldar">
   <img src="https://img.shields.io/badge/GitHub-RahulHaldar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
+<a href="https://zyvotube.in">
+  <img src="https://img.shields.io/badge/Website-zyvotube.in-ed0716?style=for-the-badge" alt="Website">
+</a>
 
 <br><br>
 
-**Building ideas into real apps. 🚀**
+*Dedicated to crafting fast, ad-free, and respectful mobile media experiences.* 🚀
 
 </div>
 
 ---
 
-# ⚠️ Important Notice
+# ⚠️ Disclaimer
 
-ZyvoTube is an independent Android project.
-
-- ZyvoTube is not an official Google or YouTube application.
-- YouTube and related trademarks belong to their respective owners.
-- Content availability depends on the underlying service and available sources.
-- Download availability may vary by content and source.
-- Users are responsible for using the application in accordance with applicable laws and service terms.
+- **ZyvoTube** is an independent third-party Android application.
+- It is **not** affiliated with, endorsed by, or sponsored by Google LLC, YouTube, or Spotify.
+- YouTube, Spotify, and all related trademarks and logos belong to their respective owners.
+- Users are solely responsible for using the application in accordance with applicable local laws and service guidelines.
 
 ---
 
@@ -633,21 +206,14 @@ ZyvoTube is an independent Android project.
 
 # ❤️ ZyvoTube
 
-### Watch. Explore. Zyvo.
+### Watch. Listen. Explore. Zyvo.
 
-**Version 1.0.2 · Built by Rahul Haldar**
+**Engineered with precision by Rahul Haldar**
 
 <br>
 
 <a href="https://github.com/Rahulhaldar/ZyvoTube/releases/latest">
-  <img src="https://img.shields.io/badge/GET%20ZYVOTUBE-ed0716?style=for-the-badge&logo=android&logoColor=white" alt="Get ZyvoTube">
+  <img src="https://img.shields.io/badge/DOWNLOAD%20ZYVOTUBE%20APK-ed0716?style=for-the-badge&logo=android&logoColor=white" alt="Download ZyvoTube APK">
 </a>
 
 </div>
-
-
-## Official website pages
-
-This repository also contains the static ZyvoTube website. The following routes are provided: `/`, `/about`, `/features`, `/download`, `/privacy`, `/terms`, `/support`, `/legal`, `/storage-help`, and `/faq`. Each route has an `index.html` file and can be hosted on static hosting that supports directory index files (for example GitHub Pages with custom domain or another static host). `sitemap.xml` and `robots.txt` are included.
-
-For static hosts that do not automatically serve directory index files, configure clean URL routing or redirects for the listed paths.
