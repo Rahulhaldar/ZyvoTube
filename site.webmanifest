@@ -1,0 +1,24 @@
+{
+  "name": "ZyvoTube — Watch. Listen. Explore.",
+  "short_name": "ZyvoTube",
+  "description": "Fast, lightweight, ad-free Android media app for YouTube & YouTube Music with SponsorBlock, ZyvoMusic DSP Audio Studio, Shorts, and offline downloads.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ed0716",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

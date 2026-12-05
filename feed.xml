@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ZyvoTube Release Notes &amp; Changelog</title>
+    <link>https://zyvotube.in/changelog</link>
+    <atom:link href="https://zyvotube.in/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Official Android release notes, feature updates, and security improvements for ZyvoTube (com.zyvotube.rahul).</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ZyvoTube v1.0.4 — ZyvoMusic DSP Studio, Channel Overhaul &amp; 0.25x Fine Scrubbing</title>
+      <link>https://zyvotube.in/changelog#v104</link>
+      <guid isPermaLink="true">https://zyvotube.in/changelog#v104</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ZyvoTube v1.0.4 introduces ZyvoMusic Audio Studio (5-band EQ, bass boost, reverb, pitch/tempo control, Karaoke Vocal Remover, Ambient Focus Mixer), synchronized karaoke lyrics, Channel Screen in-channel search with AMOLED pitch-black theme, 0.25x fine frame scrubbing, and Smart Speed silence skip.</description>
+    </item>
+  </channel>
+</rss>
