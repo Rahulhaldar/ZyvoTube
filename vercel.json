@@ -38,36 +38,63 @@
       ]
     },
     {
+      "source": "/",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=600, stale-while-revalidate=86400" },
+        { "key": "Link", "value": "</assets/Home-360.avif>; rel=preload; as=image; type=\"image/avif\", </assets/Home-640.avif>; rel=preload; as=image; type=\"image/avif\"" }
+      ]
+    },
+    {
+      "source": "/(about|changelog|contact|download|faq|features|legal|privacy|storage-help|support|terms)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=600, stale-while-revalidate=86400" }
+      ]
+    },
+    {
       "source": "/assets/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     },
     {
-      "source": "/(.*)\\.(avif|webp|png|jpg|jpeg|svg|ico)",
+      "source": "/(.*)\\.(avif|webp|png|jpg|jpeg|svg|ico|woff2)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/site\\.webmanifest",
+      "headers": [
+        { "key": "Content-Type", "value": "application/manifest+json; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400" }
       ]
     },
     {
       "source": "/(.well-known/assetlinks.json)",
       "headers": [
         { "key": "Content-Type", "value": "application/json; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400" }
       ]
     },
     {
       "source": "/(version\\.json|announcements\\.json)",
       "headers": [
         { "key": "Content-Type", "value": "application/json; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=300, stale-while-revalidate=3600" }
+        { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=300, stale-while-revalidate=3600" }
+      ]
+    },
+    {
+      "source": "/(robots\\.txt|a7f3c91e4b820d56e1a9c4f72b803d5e\\.txt)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400" }
       ]
     },
     {
       "source": "/(sitemap\\.xml|feed\\.xml)",
       "headers": [
         { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400" }
       ]
     }
   ]
