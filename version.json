@@ -10,7 +10,7 @@
   "forceUpdate": true,
   "updateEnabled": true,
   "_updateSourceGuide": "auto (smart Play Store/APK) | play_store (force Play Store) | github (direct APK) | website (direct APK)",
-  "updateSource": "github",
+  "updateSource": "play_store",
   "playStoreAvailable": true,
   "preferPlayStore": true,
   "allowDirectApkFallback": true,
