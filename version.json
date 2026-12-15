@@ -28,5 +28,5 @@
     "apkUrl":  "https://github.com/Rahulhaldar/ZyvoTube/releases/download/v1.0.6/app-release.apk",
     "downloadUrl":  "https://github.com/Rahulhaldar/ZyvoTube/releases/download/v1.0.6/app-release.apk",
     "playStoreUrl":  "https://play.google.com/store/apps/details?id=com.zyvotube.rahul",
-    "changelog":  "• Faster video startup and smoother playback with reduced buffering\\n• Improved low-network stability and adaptive quality switching\\n• Topic artist channels now show Albums \u0026 Singles\\n• Cleaner YouTube-style channel layout with external social links\\n• Red-themed download progress and controls in notifications"
+    "changelog":  "• Faster video startup and smoother playback with reduced buffering\n• Improved low-network stability and adaptive quality switching\n• Topic artist channels now show Albums \u0026 Singles\n• Cleaner YouTube-style channel layout with external social links\n• Red-themed download progress and controls in notifications"
 }
